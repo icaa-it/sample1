@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -22,7 +24,7 @@ public class Main {
                 break;
             case 2:
                 break;
-            case 3:
+            case 3: System.out.println("Result: " + (a + b));
                 break;
             case 4:
                 break;
